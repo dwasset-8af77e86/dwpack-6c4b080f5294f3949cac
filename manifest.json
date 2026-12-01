@@ -1,9 +1,1 @@
-{
-  "packs": [
-    {
-      "name": "dw_assets.pck",
-      "size": 72728812,
-      "sha256": "9a8ad2ea7d423082ece907f107a7be4c7be2e74694db7cd125fdbb93500c6276"
-    }
-  ]
-}
+{"packs": [{"name": "dw_assets.pck", "size": 75125452, "sha256": "ff2309ff4f975e7cabab88f25154872d54a68cbfc3811d48f32c0da46338eb7f"}]}
